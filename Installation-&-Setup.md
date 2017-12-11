@@ -34,5 +34,4 @@ The project has the following modules:
      Please run the file "run_valence_arousal.py" to classify using the Valence & Arousal model.    
      **OR** follow the instructions in the README file in the 'ValenceArousal' folder.    
 5. Web Interface    
-     Please run the index_final.html file after placing the whole project in the deployment folder of any Python-CGI-supported web-application server. We used MAMP for the same.    
-     **This UI part is still work in progress, please check the Project Wiki page at https://github.com/biswarajkar/storynext2/wiki for the latest setup instructions and updates**
+     Please run the **index.html** file after placing the whole project in the deployment folder of any Python-CGI-supported web-application server. We used MAMP for the same, setup instructions for which can be found [here](https://github.com/biswarajkar/storynext2/wiki/MAMP-(Web-Server)-&-CGI-Setup)
